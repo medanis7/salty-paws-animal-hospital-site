@@ -1,0 +1,287 @@
+{
+  "meta": {
+    "title": "Salty Paws Animal Hospital | Veterinary Care in Flagler Beach, FL",
+    "description": "Compassionate veterinary care in Flagler Beach, Florida. Wellness and preventive medicine, dentistry, surgery, onsite diagnostics and an online pharmacy with home delivery. Call (386) 439-2200.",
+    "themeColor": "#2AA3AD",
+    "language": "en"
+  },
+  "brand": {
+    "name": "Salty Paws Animal Hospital",
+    "shortName": "Salty Paws",
+    "logo": "images/client/logo.png",
+    "logoAlt": "Salty Paws Animal Hospital",
+    "tagline": "Coastal care for the pets you love",
+    "phone": "(386) 439-2200",
+    "phoneHref": "tel:+13864392200",
+    "text": "(386) 270-4793",
+    "textHref": "sms:+13862704793",
+    "email": "saltypawsanimalhospital@gmail.com",
+    "emailHref": "mailto:saltypawsanimalhospital@gmail.com",
+    "address": "208 N 2nd St, Flagler Beach, FL 32136",
+    "addressLine1": "208 N 2nd St",
+    "addressLine2": "Flagler Beach, FL 32136",
+    "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=208+N+2nd+St+Flagler+Beach+FL+32136",
+    "mapsEmbed": "https://www.google.com/maps?q=208+N+2nd+St,+Flagler+Beach,+FL+32136&output=embed",
+    "whatsapp": "13864392200",
+    "socials": [
+      { "label": "Facebook", "href": "https://www.facebook.com/people/Salty-Paws-Animal-Hospital/61554049362336/" },
+      { "label": "Instagram", "href": "https://www.instagram.com/saltypawsanimal" }
+    ]
+  },
+  "topbar": {
+    "note": "Mon–Sat 8:00 AM – 6:00 PM",
+    "callLabel": "Call",
+    "textLabel": "Text us"
+  },
+  "nav": [
+    { "label": "Services", "href": "#services" },
+    { "label": "Pharmacy", "href": "#pharmacy" },
+    { "label": "Our team", "href": "#team" },
+    { "label": "FAQ", "href": "#faq" },
+    { "label": "Visit", "href": "#visit" }
+  ],
+  "navCta": { "label": "Request appointment", "href": "#appointment" },
+  "hero": {
+    "eyebrow": "Flagler Beach, Florida",
+    "title": "Veterinary care that feels like",
+    "titleAccent": "home",
+    "subtitle": "Preventive medicine, dentistry, surgery and an onsite pharmacy for the pets who share your life. Same team, same building on 2nd Street, now with a calmer way to book.",
+    "primaryCta": { "label": "Request an appointment", "href": "#appointment" },
+    "secondaryCta": { "label": "Call (386) 439-2200", "href": "tel:+13864392200" },
+    "image": "images/client/hero-collage.jpg",
+    "imageAlt": "Patients of Salty Paws Animal Hospital and the clinic building in Flagler Beach",
+    "badge": {
+      "title": "Open six days a week",
+      "text": "Mon–Sat until 6 PM. Walk-ins welcome for urgent concerns."
+    }
+  },
+  "highlights": [
+    { "icon": "clock", "title": "Six days a week", "text": "Monday to Saturday, 8 AM to 6 PM, right on 2nd Street." },
+    { "icon": "heart", "title": "Fear Free handling", "text": "Low-stress visits for nervous pets and gentle first exams." },
+    { "icon": "flask", "title": "Onsite lab & imaging", "text": "Bloodwork, radiography and ultrasound under one roof." },
+    { "icon": "truck", "title": "Medication delivered", "text": "Online pharmacy with home delivery and compounded refills." }
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "title": "Complete care, clearly explained",
+    "intro": "One hospital for the everyday and the unexpected. Every visit starts with a conversation about your pet, your routine and what actually works for your family.",
+    "items": [
+      {
+        "icon": "shield",
+        "title": "Preventive & wellness care",
+        "text": "Personalized health plans across every life stage, from first puppy and kitten visits to senior checkups, vaccines, heartworm prevention and nutrition guidance.",
+        "tags": ["Wellness exams", "Vaccines", "Senior care"]
+      },
+      {
+        "icon": "pill",
+        "title": "Online pharmacy & home delivery",
+        "text": "Order refills online and have them shipped to your door, including compounded medications prepared in the strength and flavor your pet will actually take.",
+        "tags": ["Home delivery", "Compounding", "Refills"]
+      },
+      {
+        "icon": "tooth",
+        "title": "Dentistry",
+        "text": "Anesthetic dental cleanings with digital dental imaging, plus non-anesthetic cleanings for pets who qualify. Bad breath is worth a closer look.",
+        "tags": ["Dental cleaning", "Oral surgery", "At-home care"]
+      },
+      {
+        "icon": "stethoscope",
+        "title": "Diagnostics & onsite lab",
+        "text": "Blood machines, radiography and ultrasound in the building, so answers and treatment plans rarely wait for an outside lab.",
+        "tags": ["Bloodwork", "X-ray", "Ultrasound"]
+      },
+      {
+        "icon": "scalpel",
+        "title": "Surgery & pain management",
+        "text": "Spays, neuters and soft tissue surgery with careful monitoring, plus laser therapy and medication options for chronic or post-operative pain.",
+        "tags": ["Soft tissue", "Spay & neuter", "Laser therapy"]
+      },
+      {
+        "icon": "paw",
+        "title": "Urgent & same-day care",
+        "text": "Worried about your pet right now? Call us and come in. If we are closed, our after-hours partners are listed below and ready to help.",
+        "tags": ["Same-day", "Urgent visits", "Referrals"]
+      }
+    ]
+  },
+  "pharmacy": {
+    "eyebrow": "Pharmacy",
+    "title": "Refills without the extra trip",
+    "text": "Our onsite pharmacy covers most prescriptions before you leave the building, and our online store delivers preventatives and long-term medications straight to your door. Compounded medications are available when your pet needs a different strength, a liquid instead of a tablet, or a flavor that goes down easier.",
+    "points": [
+      { "title": "Home delivery", "text": "Order from home and track your pet's medication to the door." },
+      { "title": "Compounded medications", "text": "Custom strengths, liquids, chews and transdermal gels." },
+      { "title": "Refill help", "text": "Call or text the clinic and we will confirm before it ships." }
+    ],
+    "image": "images/client/online-pharmacy.png",
+    "imageAlt": "Online pharmacy icon from Salty Paws Animal Hospital",
+    "primaryCta": { "label": "Text a refill request", "href": "sms:+13862704793" },
+    "secondaryCta": { "label": "Call the pharmacy line", "href": "tel:+13864392200" }
+  },
+  "team": {
+    "eyebrow": "Our team",
+    "title": "The people your pet will meet",
+    "intro": "Four doctors and a full support team who live here, paddle these waters and answer the phone themselves. You will see the same familiar faces each visit.",
+    "doctors": [
+      {
+        "name": "Dr. Carrie Coffey",
+        "role": "Veterinarian, DVM",
+        "bio": "A 2011 University of Florida graduate who traded a classroom for the exam room. Carrie takes the extra time to explain what is happening and why, with a particular love for surgery and dental care.",
+        "photo": null
+      },
+      {
+        "name": "Dr. Heather Rogers",
+        "role": "Veterinarian, DVM",
+        "bio": "Fear Free certified and a veteran of disaster response work, Dr. Rogers builds visits around keeping pets calm. Dachshunds Guppy and Tadpole keep her honest at home.",
+        "photo": null
+      },
+      {
+        "name": "Dr. Lauren Peter",
+        "role": "Veterinarian, DVM",
+        "bio": "Graduated from UF in 2025 with a Shelter Medicine certificate. Lauren advocates for animals in and out of the hospital and has a deep interest in surgery.",
+        "photo": null
+      },
+      {
+        "name": "Dr. Sophie Schecter",
+        "role": "Veterinarian, DVM",
+        "bio": "Born and raised in Ormond Beach, Dr. Schecter focuses on dermatology, dentistry and internal medicine, and believes client education is the heart of preventive care.",
+        "photo": "images/client/team-schecter.jpg"
+      }
+    ],
+    "careTeam": {
+      "title": "Caring support team",
+      "text": "Client care coordinators, technicians and assistants who remember your pet's name, hold the leash during a nervous moment and follow up after surgery. They are the reason visits feel personal here.",
+      "photos": [
+        "images/client/team-dayna.jpg",
+        "images/client/team-alex.jpg",
+        "images/client/team-alisha.jpg",
+        "images/client/team-aliya.jpg",
+        "images/client/team-catherine.jpg",
+        "images/client/team-grace.jpg",
+        "images/client/team-zariah.jpg"
+      ],
+      "note": "Photos of our own staff, pulled from the hospital's current website."
+    }
+  },
+  "why": {
+    "eyebrow": "Why families stay",
+    "title": "A neighborhood hospital, not a call center",
+    "items": [
+      { "number": "01", "title": "One team, every visit", "text": "Your pet's history stays with the people who know them, so you are not repeating the same story at every appointment." },
+      { "number": "02", "title": "Clear plans and honest options", "text": "We explain what we found, what we recommend and what can wait, then decide together." },
+      { "number": "03", "title": "Built for nervous pets", "text": "Fear Free handling, quiet rooms and extra time for pets who need to settle before an exam." }
+    ]
+  },
+  "gallery": {
+    "eyebrow": "Inside the hospital",
+    "title": "A calm place to land",
+    "intro": "Bright rooms, familiar faces and a team that sits on the floor when that is what your dog needs.",
+    "items": [
+      { "image": "images/client/care-1.jpg", "alt": "Technician examining a goldendoodle on a blanket in an exam room", "caption": "Low-stress exams" },
+      { "image": "images/client/surgery.jpg", "alt": "Surgical care at Salty Paws Animal Hospital", "caption": "Surgical suite" },
+      { "image": "images/client/clinic-2.jpg", "alt": "A member of the Salty Paws care team in the clinic hallway", "caption": "Our care team" },
+      { "image": "images/client/clinic-5.jpg", "alt": "Salty Paws staff member in the treatment area", "caption": "Treatment area" },
+      { "image": "images/client/care-2.jpg", "alt": "A team member comforting a pet during a visit", "caption": "Gentle handling" },
+      { "image": "images/client/dog-phone.jpg", "alt": "A dog waiting by the window", "caption": "Patients welcome" }
+    ]
+  },
+  "faq": {
+    "eyebrow": "Good to know",
+    "title": "Questions we hear every week",
+    "intro": "If your question is not here, call or text us. A real person will answer during open hours.",
+    "items": [
+      {
+        "q": "Are you accepting new patients?",
+        "a": "Yes. New dogs, cats and pocket pets are welcome. Request an appointment here or call (386) 439-2200 and we will find the first available slot, including same-day openings for urgent concerns."
+      },
+      {
+        "q": "What are your hours?",
+        "a": "We are open Monday through Saturday from 8:00 AM to 6:00 PM and closed on Sunday. Holiday hours are posted at the front desk and on our Facebook page."
+      },
+      {
+        "q": "What should I bring to a first visit?",
+        "a": "Any previous veterinary records, a list of current medications and preventatives, and your pet on a leash or in a carrier. If you are transferring care, ask your prior clinic to email records ahead of time so we can review them before you arrive."
+      },
+      {
+        "q": "What happens if my pet needs help after hours?",
+        "a": "Call Allied Veterinary Specialists at (386) 287-6500 or St. Augustine Regional Veterinary Emergency Center at (904) 797-5770. Both are equipped for overnight and weekend emergencies, and they will send records back to us for follow-up."
+      },
+      {
+        "q": "Can I get prescriptions delivered?",
+        "a": "Yes. Most medications are available through our online pharmacy with home delivery, and we can prepare compounded versions when a standard form does not suit your pet. Text (386) 270-4793 with the medication name and we will confirm the refill."
+      },
+      {
+        "q": "Do you offer dental cleanings?",
+        "a": "We offer anesthetic dental cleanings with imaging for pets who need a full assessment, and non-anesthetic cleanings for those who qualify. A quick exam tells us which path is right for your pet."
+      },
+      {
+        "q": "How do I request an appointment?",
+        "a": "Use the request form on this page, call (386) 439-2200 or text (386) 270-4793. Requests are answered during open hours, and we will confirm the exact time with you before your visit."
+      }
+    ]
+  },
+  "appointment": {
+    "eyebrow": "Appointments",
+    "title": "Request a visit",
+    "intro": "Tell us a little about your pet and we will follow up to confirm a time. For emergencies, please call us directly instead of using this form.",
+    "formNote": "This form opens WhatsApp with your details ready to send. Prefer not to use WhatsApp? Call or text us and we will book you in.",
+    "fields": {
+      "name": "Your name",
+      "phone": "Phone number",
+      "email": "Email (optional)",
+      "petName": "Pet's name",
+      "petType": "Type of pet",
+      "service": "What do you need?",
+      "date": "Preferred date",
+      "time": "Preferred time",
+      "notes": "Anything we should know?"
+    },
+    "petTypes": ["Dog", "Cat", "Puppy", "Kitten", "Other"],
+    "services": [
+      "Wellness or annual exam",
+      "Vaccines",
+      "Dental care",
+      "Surgery consultation",
+      "Sick or urgent visit",
+      "Pharmacy or refill",
+      "New patient visit",
+      "Something else"
+    ],
+    "times": ["Morning (8 AM – 12 PM)", "Afternoon (12 PM – 4 PM)", "Late afternoon (4 PM – 6 PM)", "Any time"],
+    "submit": "Send request on WhatsApp",
+    "callCta": { "label": "Call (386) 439-2200", "href": "tel:+13864392200" },
+    "textCta": { "label": "Text (386) 270-4793", "href": "sms:+13862704793" },
+    "successTitle": "Your WhatsApp is opening",
+    "successText": "Send the message and our team will reply during open hours to confirm your appointment."
+  },
+  "visit": {
+    "eyebrow": "Visit us",
+    "title": "Two blocks from the beach",
+    "address": "208 N 2nd St, Flagler Beach, FL 32136",
+    "hoursTitle": "Hospital hours",
+    "hours": [
+      { "day": "Monday", "time": "8:00 AM – 6:00 PM" },
+      { "day": "Tuesday", "time": "8:00 AM – 6:00 PM" },
+      { "day": "Wednesday", "time": "8:00 AM – 6:00 PM" },
+      { "day": "Thursday", "time": "8:00 AM – 6:00 PM" },
+      { "day": "Friday", "time": "8:00 AM – 6:00 PM" },
+      { "day": "Saturday", "time": "8:00 AM – 6:00 PM" },
+      { "day": "Sunday", "time": "Closed" }
+    ],
+    "contactTitle": "Reach the front desk",
+    "parkingNote": "Free parking in front of the building, with a covered entry and a ramp at the main door.",
+    "emergency": {
+      "title": "After-hours emergencies",
+      "text": "If your pet needs immediate help outside our open hours, contact one of our emergency partners. Call ahead so their team can prepare for your arrival.",
+      "clinics": [
+        { "name": "Allied Veterinary Specialists (AVS)", "phone": "(386) 287-6500", "href": "tel:+13862876500" },
+        { "name": "St. Augustine Regional Veterinary Emergency Center (SARVEC)", "phone": "(904) 797-5770", "href": "tel:+19047975770" }
+      ]
+    }
+  },
+  "footer": {
+    "blurb": "A small animal hospital in Flagler Beach caring for dogs, cats and the families who love them.",
+    "legal": "Salty Paws Animal Hospital. All rights reserved.",
+    "credit": "Website preview built by Anixis."
+  }
+}
